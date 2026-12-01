@@ -13,3 +13,6 @@
 ![2](/Work/img/image-4.png)
 
 ![3](/Work/img/image-5.png)
+
+#### Задание 3
+
