@@ -24,3 +24,7 @@
 
 ![Задание 4:](/Homework_1/Img/image-4.png)
 
+#### Задание 5
+
+![Задание 5:](/Homework_1/Img/image-5.png)
+
