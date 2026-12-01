@@ -4,4 +4,12 @@
 
 #### Задание 1
 
-![Задание 2](/Work/img/image-2.png)
+![Задание 1](/Work/img/image-2.png)
+
+#### Задание 2
+
+![1](/Work/img/image-3.png)
+
+![2](/Work/img/image-4.png)
+
+![3](/Work/img/image-5.png)
